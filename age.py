@@ -1,4 +1,7 @@
+from datetime import datetime
 
-bYear = init(input("Enter your birth year: "));
+bYear = int(input("Enter your birth year: "));
 
-print(2022 -bYear)
+cYear = datetime.now().year
+
+print(cYear -bYear)
